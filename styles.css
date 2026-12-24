@@ -1,9 +1,9 @@
 /* Root Variables */
 :root {
 
-    --icons-font: "Segoe Fluent Icons";
+    --icons-font: "Segoe Fluent Icons"; 
     --icons-font-fallback: "JetBrainsMono NFP", "JetBrainsMono Nerd Font Propo";
-    --system-font: "JetBrainsMono NFP", "JetBrainsMono Nerd Font Propo";
+    --system-font: "Iosevka NFP ExtraBold", "Iosevka Nerd Font Propo";
     --specialFont: "Segoe UI Variable", "Segoe UI";
     --border-radius: 0;
     --border-radius2: 0;
@@ -1221,6 +1221,7 @@ Example: "Windows Media" becomes "windows-media" */
 
 /* Separator_widget */
 .separator-widget .widget-container .label{
+    font-size: 14px;
     color: var(--text);
     margin-left: -3px;
     margin-right: -3px;

@@ -56,6 +56,7 @@ bars:
       - language
       - lines
       - systray
+      - battery
       - wifi
       - bluetooth
       - notifications
@@ -131,17 +132,18 @@ widgets:
       label: '{%a, %d %b %H:%M}<span>{alarm}</span>'
       label_alt: '{%a, %d %b %H:%M}'
       timezones: ["Asia/Colombo"]
-      calendar:
-        blur: false
-        round_corners: false
-        alignment: center
-        direction: down
-        extended: false
-        show_years: true
-        show_holidays: false
-        show_week_numbers: true
+      # calendar:
+      #   blur: false
+      #   round_corners: false
+      #   alignment: center
+      #   direction: down
+      #   extended: false
+      #   show_years: true
+      #   show_holidays: false
+      #   show_week_numbers: true
       callbacks:
-        on_left: toggle_calendar
+        on_left: >-
+          exec wezterm --config-file "C:\Users\Thath\.config\yasb\calcure-wezterm.lua" start --always-new-process --class Calcure -- powershell.exe -NoLogo -NoProfile -Command "python -m calcure"
   volume:
     type: yasb.volume.VolumeWidget
     options:
@@ -754,4 +756,31 @@ widgets:
           exec wezterm --config-file "C:\Users\Thath\.config\yasb\kotofetch-wezterm.lua" start --always-new-process --class Kotofetch -- powershell.exe -NoLogo -NoProfile -File "C:\Users\Thath\.config\yasb\kotofetch-terminal.ps1"
         on_middle: "do_nothing"
         on_right: "do_nothing"
+
+  battery:
+    type: "yasb.battery.BatteryWidget"
+    options:
+      label: "<span>{icon}</span> {percent}%"
+      label_alt: "<span>{icon}</span> {percent}% | {power}W | {time_remaining}"
+      update_interval: 5000
+      time_remaining_natural: False
+      hide_unsupported: True
+      charging_options:
+        icon_format: "{charging_icon} {icon}"
+        blink_charging_icon: true
+        blink_interval: 500
+      status_thresholds:
+        critical: 10
+        low: 25
+        medium: 75
+        high: 95
+        full: 100
+      status_icons:
+        icon_charging: "\uf0e7"
+        icon_critical: "\uf244"
+        icon_low: "\uf243"
+        icon_medium: "\uf242"
+        icon_high: "\uf241"
+        icon_full: "\uf240"
+
 
