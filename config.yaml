@@ -33,35 +33,35 @@ bars:
       right: 0
     widgets:
       left:
-      - home
-      - lines
-      - kotofetch
-      - lines
-      - audio_visualizer
-      #- komorebi_workspaces
-      #- lines
-      #- komorebi_active_layout
-      #- lines
-      #- taskbar
+        - home
+        - lines
+        - kotofetch
+        - lines
+        - audio_visualizer
+        #- komorebi_workspaces
+        #- lines
+        #- komorebi_active_layout
+        #- lines
+        #- taskbar
       center:
         - clock
       right:
-       - media
-      #- lines
-      #- cpu
-      #- lines
-      #- memory
-      - lines
-      - volume
-      - lines
-      - language
-      - lines
-      - systray
-      - battery
-      - wifi
-      - bluetooth
-      - notifications
-      - control_center
+        - media
+        #- lines
+        #- cpu
+        #- lines
+        #- memory
+        - lines
+        - volume
+        - lines
+        - language
+        - lines
+        - systray
+        - battery
+        - wifi
+        - bluetooth
+        - notifications
+        - control_center
 widgets:
   wifi:
     type: "yasb.wifi.WifiWidget"
@@ -154,9 +154,9 @@ widgets:
       icons:
         "muted": "\ueee8" # Icon for muted
         "10": "\uf026"  # Icon for 0-10% volume
-        "30": "\uf027"  # Icon for 11-30% volume
-        "60": "\uefcf"  # Icon for 31-60% volume
-        "100": "\uf028" # Icon for 61-100% volume
+        "30": "\uf026"  # Icon for 11-30% volume
+        "60": "\uf026"  # Icon for 31-60% volume
+        "100": "\uf026" # Icon for 61-100% volume
       callbacks:
         on_left: toggle_volume_menu
         on_right: toggle_mute

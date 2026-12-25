@@ -649,9 +649,9 @@
 
 .volume-widget .icon {
     color: var(--text);
-    font-family: var(--icons-font-fallback);
+    font-family: "JetBrainsMono NFP";
     padding-right: 5px;
-    padding-top: 1px;
+    
 }
 
 .audio-menu {
