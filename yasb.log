@@ -1583,3 +1583,147 @@ RuntimeError: Event loop stopped before Future completed.
 2026-12-25 14:41:34,121 [INFO] [Dummy-9] [root/windows_notification.py:122]: Notification service stopped
 2026-12-25 14:41:34,210 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
 2026-12-25 14:41:34,227 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-25 14:41:35,382 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 14:41:35,384 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 14:41:35,385 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 14:41:36,881 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-25 14:41:37,076 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-25 14:41:37,443 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-25 14:41:37,488 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-25 14:41:37,490 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 6856)
+2026-12-25 14:41:37,579 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-25 14:41:37,606 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-25 14:41:37,969 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-25 14:41:37,980 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\thath\.config\yasb
+2026-12-25 14:41:37,980 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-25 14:41:38,017 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-25 14:56:13,305 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-25 14:56:13,312 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-12-25 14:56:13,528 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-25 16:49:15,766 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 16:49:15,769 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 16:49:15,771 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 16:49:21,460 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-25 16:49:22,790 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-25 16:49:23,971 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 23124)
+2026-12-25 16:49:24,516 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-25 16:49:24,827 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-25 16:49:25,096 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-25 16:49:25,148 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-25 16:49:25,871 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-25 16:49:25,884 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\thath\.config\yasb
+2026-12-25 16:49:25,885 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-25 16:49:25,966 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-25 21:43:44,545 [INFO] [WiFiConnectWorker] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-25 21:43:44,652 [INFO] [WiFiConnectWorker] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-25 21:43:44,736 [INFO] [WiFiConnectWorker] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-25 21:43:44,898 [INFO] [WiFiConnectWorker] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-25 21:43:44,918 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-12-25 21:43:45,395 [INFO] [WiFiConnectWorker] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-25 21:43:45,866 [INFO] [WiFiConnectWorker] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-25 21:43:49,638 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:43:49,639 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:43:49,641 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:43:50,676 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-25 21:43:54,990 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-25 21:43:55,839 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 23124)
+2026-12-25 21:43:55,861 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-25 21:43:55,989 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-25 21:43:56,158 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-25 21:43:56,206 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-25 21:43:57,060 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-25 21:43:57,077 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\thath\.config\yasb
+2026-12-25 21:43:57,078 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-25 21:43:57,097 [INFO] [Dummy-9] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-25 21:48:00,045 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:50:27,059 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:51:22,532 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: reload
+2026-12-25 21:51:22,533 [INFO] [CLIPipeServer] [root/controller.py:22]: Reloading Application from CLI...
+2026-12-25 21:51:22,639 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-25 21:51:22,884 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-25 21:51:22,889 [INFO] [Dummy-9] [root/windows_notification.py:122]: Notification service stopped
+2026-12-25 21:51:23,156 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-25 21:51:23,228 [INFO] [Thread-11 (_restart_pipe_server)] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-25 21:51:23,232 [INFO] [Thread-12 (_run_server)] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:51:23,238 [INFO] [Thread-11 (_restart_pipe_server)] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:51:23,240 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-25 21:51:27,197 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:51:27,356 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:51:27,357 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:51:27,729 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:51:27,758 [ERROR] [MainThread] [root/config.py:158]: User config file could not be loaded. Exiting Application.
+2026-12-25 21:51:48,185 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:51:48,186 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:51:48,186 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:51:48,251 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:51:48,256 [ERROR] [MainThread] [root/config.py:158]: User config file could not be loaded. Exiting Application.
+2026-12-25 21:52:08,414 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:52:08,415 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:52:08,416 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:52:08,499 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:52:08,508 [ERROR] [MainThread] [root/config.py:158]: User config file could not be loaded. Exiting Application.
+2026-12-25 21:52:29,344 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:52:29,345 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:52:29,350 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:52:29,411 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:52:29,418 [ERROR] [MainThread] [root/config.py:158]: User config file could not be loaded. Exiting Application.
+2026-12-25 21:52:50,927 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:52:50,928 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:52:50,929 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:52:50,988 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:52:50,992 [ERROR] [MainThread] [root/config.py:158]: User config file could not be loaded. Exiting Application.
+2026-12-25 21:55:30,391 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:55:30,394 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:55:30,395 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:55:30,745 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:55:30,757 [ERROR] [MainThread] [root/config.py:158]: User config file could not be loaded. Exiting Application.
+2026-12-25 21:56:38,741 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:56:38,742 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:56:38,743 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:56:38,804 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:56:38,809 [ERROR] [MainThread] [root/config.py:158]: User config file could not be loaded. Exiting Application.
+2026-12-25 21:57:48,477 [INFO] [MainThread] [root/log.py:106]: YASB v2.1.0
+2026-12-25 21:57:48,478 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-25 21:57:48,479 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-25 21:57:48,543 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\Thath\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 35, column 7
+expected <block end>, but found '-'
+  in "C:\Users\Thath\.config\yasb\config.yaml", line 54, column 7
+2026-12-25 21:57:48,549 [ERROR] [MainThread] [root/config.py:158]: User config file could not be loaded. Exiting Application.

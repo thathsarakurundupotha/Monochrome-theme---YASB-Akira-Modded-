@@ -37,6 +37,7 @@ bars:
       - lines
       - kotofetch
       - lines
+      - audio_visualizer
       #- komorebi_workspaces
       #- lines
       #- komorebi_active_layout
@@ -45,8 +46,7 @@ bars:
       center:
         - clock
       right:
-      - audio_visualizer
-      - media
+       - media
       #- lines
       #- cpu
       #- lines
@@ -152,11 +152,11 @@ widgets:
       label_alt: "{level}"
       tooltip: true
       icons:
-        "muted": "\uf026" # Icon for muted
+        "muted": "\ueee8" # Icon for muted
         "10": "\uf026"  # Icon for 0-10% volume
-        "30": "\uf026"  # Icon for 11-30% volume
-        "60": "\uf026"  # Icon for 31-60% volume
-        "100": "\uf026" # Icon for 61-100% volume
+        "30": "\uf027"  # Icon for 11-30% volume
+        "60": "\uefcf"  # Icon for 31-60% volume
+        "100": "\uf028" # Icon for 61-100% volume
       callbacks:
         on_left: toggle_volume_menu
         on_right: toggle_mute
