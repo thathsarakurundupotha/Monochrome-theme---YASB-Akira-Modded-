@@ -3,6 +3,7 @@
 
     --icons-font: "Segoe Fluent Icons"; 
     --icons-font-fallback: "JetBrainsMono NFP", "JetBrainsMono Nerd Font Propo";
+    --japanese-font: "M+1 NFP", "M+1 Nerd Font Propo";
     --system-font: "Iosevka NFP ExtraBold", "Iosevka Nerd Font Propo";
     --specialFont: "Segoe UI Variable", "Segoe UI";
     --border-radius: 0;
@@ -314,10 +315,9 @@
 }
 
 /* Home Menu */
-.home-widget .icon {
-    font-family: var(--system-font);
-    font-size: var(--fontSize);
-    font-weight: bold;
+.home-widget .label {
+    font-family: var(--japanese-font);
+    font-weight: 800;
     color: var(--text);
     padding-bottom: 0px;
     padding-right: 4px;
@@ -2109,11 +2109,13 @@ which is 16 pixels same as the other sections. */
 }
 .kotofetch-widget .label {
     color: var(--text);
-    font-family: var(--system-font);
+    font-family: var(--japanese-font);
     font-weight: 800;
     
 }
 .kotofetch-widget .label:hover {
     color: var(--accent);
 }
-
+.battery-widget .icon {
+  margin-right: 4px;
+}

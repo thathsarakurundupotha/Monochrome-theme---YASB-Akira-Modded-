@@ -108,7 +108,7 @@ widgets:
     type: yasb.home.HomeWidget
     options:
       direction: down
-      label: "<span>家</span>"
+      label: "家"
       menu_list:
       - title: User Home
         path: '~'
@@ -121,7 +121,7 @@ widgets:
       system_menu: true
       power_menu: false
       blur: false
-      round_corners: true
+      round_corners: false
       round_corners_type: normal
       border_color: System
       alignment: left
