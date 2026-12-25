@@ -36,11 +36,14 @@ bars:
       - home
       - lines
       - kotofetch
+      - lines
       #- komorebi_workspaces
       #- lines
       #- komorebi_active_layout
       #- lines
       #- taskbar
+      center:
+        - clock
       right:
       - audio_visualizer
       - media
@@ -50,8 +53,6 @@ bars:
       #- memory
       - lines
       - volume
-      - lines
-      - clock
       - lines
       - language
       - lines
