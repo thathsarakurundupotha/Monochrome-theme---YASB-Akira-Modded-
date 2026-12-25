@@ -322,7 +322,9 @@
     padding-bottom: 0px;
     padding-right: 4px;
 }
-
+.home-widget .label:hover {
+  color: var(--accent);
+}
 .home-menu {
     background-color: var(--background);
     border: 1px solid var(--border);
@@ -2117,5 +2119,7 @@ which is 16 pixels same as the other sections. */
     color: var(--accent);
 }
 .battery-widget .icon {
+  font-family: "Segoe Fluent Icons";
+  font-size: 15px;
   margin-right: 4px;
 }

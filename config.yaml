@@ -766,7 +766,7 @@ widgets:
       time_remaining_natural: False
       hide_unsupported: True
       charging_options:
-        icon_format: "{charging_icon} {icon}"
+        icon_format: "{charging_icon}"
         blink_charging_icon: true
         blink_interval: 500
       status_thresholds:
@@ -776,11 +776,11 @@ widgets:
         high: 95
         full: 100
       status_icons:
-        icon_charging: "\uf0e7"
-        icon_critical: "\uf244"
-        icon_low: "\uf243"
-        icon_medium: "\uf242"
-        icon_high: "\uf241"
-        icon_full: "\uf240"
+        icon_charging: "\ue945"
+        icon_critical: "\ue996"
+        icon_low: "\ue851"
+        icon_medium: "\ue855"
+        icon_high: "\ue857"
+        icon_full: "\ue83f"
 
 
